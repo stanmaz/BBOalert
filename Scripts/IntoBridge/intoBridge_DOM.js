@@ -1,4 +1,4 @@
-var IntoBridgePatchVerion = "1.0.7";
+var IntoBridgePatchVerion = "1.0.8";
 document.title = document.title + " IntoBridgePatch " + IntoBridgePatchVerion;
 
 function isIntoBridge() {
